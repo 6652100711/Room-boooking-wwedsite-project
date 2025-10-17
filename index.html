@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบจองทรัพยากรห้อง มหาวิทยาลัย XXXX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ระบบจองห้อง & ที่นั่ง (UNI-RESERVE)</div>
+        <nav>
+            <a href="#meeting">จองห้องประชุม</a>
+            <a href="#movie">จองที่นั่งดูหนัง</a>
+            <a href="#history">ประวัติการจอง</a>
+            <a href="#profile" class="user-link">นายสมชาย (บุคลากร)</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section class="status-calendar">
+            <h2>สถานะการใช้งานห้องทั้งหมด (ภาพรวมรายเดือน)</h2>
+            <div class="calendar-display">[พื้นที่แสดงปฏิทินรวม]</div>
+            <p>กรุณาตรวจสอบปฏิทินก่อนส่งคำขอจอง</p>
+        </section>
+
+        <section id="meeting" class="booking-module meeting-module">
+            <h3>&#9201; จองห้องประชุม (จองห้อง)</h3>
+            <p>สำหรับการใช้งานกลุ่ม/ส่วนตัว ต้องได้รับการอนุมัติจากเจ้าหน้าที่</p>
+            <form action="#" method="post" class="booking-form">
+                <select name="room_type" required>
+                    <option value="">เลือกห้องประชุม</option>
+                    <option value="A">ห้องประชุม A (20 ที่นั่ง)</option>
+                    <option value="B">ห้องประชุม B (10 ที่นั่ง)</option>
+                </select>
+                <input type="date" name="booking_date" required>
+                <div class="time-slot">
+                    <input type="time" name="start_time" required>
+                    <span>ถึง</span>
+                    <input type="time" name="end_time" required>
+                </div>
+                <textarea name="purpose" placeholder="วัตถุประสงค์การใช้งานโดยละเอียด" required></textarea>
+                <button type="submit" class="btn-submit">ส่งคำขอจองห้อง</button>
+            </form>
+        </section>
+
+        <section id="movie" class="booking-module movie-module">
+            <h3>&#127916; จองที่นั่งห้องดูหนัง (จองรายกิจกรรม)</h3>
+            <p>กิจกรรมนี้เป็นสาธารณะ โปรดระบุจำนวนที่นั่งที่ต้องการ</p>
+            
+            <div class="movie-schedule">
+                <div class="activity-card">
+                    <h4>[14:00 - 16:30] The Social Network</h4>
+                    <p><strong>วันที่:</strong> 2025/11/15 | <strong>ห้อง:</strong> ดูหนัง 1</p>
+                    <p class="seats-info">ที่นั่งคงเหลือ: <span class="remaining">18</span> / 30</p>
+                    <form action="#" method="post" class="seat-form">
+                        <input type="number" name="seats" placeholder="จำนวนที่นั่ง (สูงสุด 5)" min="1" max="5" required>
+                        <button type="submit" class="btn-submit-seat">จองที่นั่ง</button>
+                    </form>
+                </div>
+                <div class="activity-card">
+                    <h4>[10:00 - 12:00] Workshop ตัดต่อวิดีโอ</h4>
+                    <p><strong>วันที่:</strong> 2025/11/16 | <strong>ห้อง:</strong> ดูหนัง 1</p>
+                    <p class="seats-info">ที่นั่งคงเหลือ: <span class="remaining">29</span> / 30</p>
+                    <form action="#" method="post" class="seat-form">
+                        <input type="number" name="seats" placeholder="จำนวนที่นั่ง (สูงสุด 5)" min="1" max="5" required>
+                        <button type="submit" class="btn-submit-seat">จองที่นั่ง</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2025 University XXXX | IT Project
+    </footer>
+</body>
+</html>
